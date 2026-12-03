@@ -3,8 +3,10 @@
 echo "FUNCTIONS EXAMPLE WITH ARGUMENTS"
 
 greet() {
-	local name=$1
+	local value=$1
 	echo "Welcome to bash-Scripting Class $name !!"
 }
 
-greet "luis"
+echo "Enter Your name"
+read name 
+greet $name
